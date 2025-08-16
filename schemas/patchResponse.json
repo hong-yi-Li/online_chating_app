@@ -1,0 +1,14 @@
+{
+  "$id": "patchResponse.json",
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "title": "patchResponseSchema",
+  "type": "object",
+  "required": ["uri", "message", "patchFailed"],
+  "properties": {
+    "uri": { "type": "string" },
+    "patchFailed": { "type": "boolean" },
+    "message": { "type": "string" }
+  },
+
+  "additionalProperties": false
+}

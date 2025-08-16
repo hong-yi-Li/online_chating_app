@@ -1,0 +1,12 @@
+{
+  "$id": "putResponse.json",
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "title": "putResponseSchema",
+  "type": "object",
+  "required": ["uri"],
+  "properties": {
+    "uri": { "type": "string" }
+  },
+
+  "additionalProperties": false
+}

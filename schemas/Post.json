@@ -1,0 +1,39 @@
+{
+  "$id": "Post.json",
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "title": "PostSchema",
+  "type": "object",
+  "required": ["path", "doc", "meta"],
+  "properties": {
+    "path": { "type": "string" },
+    "doc": {
+      "type": "object",
+      "properties": {
+        "msg": { "type": "string" },
+        "parent": { "type": "string" },
+        "reactions": {
+          "type": "object",
+
+          "properties": {
+            "frown": { "type": "array" },
+            "smile": { "type": "array" },
+            "like": { "type": "array" },
+            "celebrate": { "type": "array" }
+          }
+        },
+        "extensions": { "type": "object" }
+      }
+    },
+    "meta": {
+      "type": "object",
+      "properties": {
+        "createdAt": { "type": "integer" },
+        "createdBy": { "type": "string" },
+        "lastModifiedAt": { "type": "integer" },
+        "lastModifiedBy": { "type": "string" }
+      }
+    },
+
+    "additionalProperties": false
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$id": "patchOperation.json",
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "title": "patchOperationSchema",
+  "type": "object",
+  "required": ["op", "path", "value"],
+  "properties": {
+    "op": { "type": "string" },
+    "path": { "type": "boolean" },
+    "value": { "type": "object", "additionalProperties": false }
+  },
+
+  "additionalProperties": false
+}

@@ -1,0 +1,14 @@
+{
+  "$id": "sse.json",
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "title": "sseSchema",
+  "type": "object",
+  "required": ["data", "event", "id"],
+  "properties": {
+    "data": { "type": "string" },
+    "event": { "type": "string" },
+    "id": { "type": "string" }
+  },
+
+  "additionalProperties": true
+}

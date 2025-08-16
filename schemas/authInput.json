@@ -1,0 +1,12 @@
+{
+  "$id": "authInput.json",
+  "$schema": "http://json-schema.org/draft-07/schema",
+  "title": "authInputSchema",
+  "type": "object",
+  "required": ["username"],
+  "properties": {
+    "username": { "type": "string" }
+  },
+
+  "additionalProperties": false
+}

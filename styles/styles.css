@@ -1,0 +1,553 @@
+/* This file contians all the styles for the web page. */
+body {
+  background-color: #dbdcdb;
+  font-size: 19px;
+}
+
+/* Styles for the navbar */
+#navBar {
+  display: flex;
+  background-color: #ffffff;
+  padding: 10px;
+  justify-content: space-between;
+  align-items: center;
+  /*background-color: #ffffff;*/
+  background-color: rgb(249, 237, 255);
+  color: rgb(11, 11, 11);
+  padding: 10px 20px;
+  height: 60px;
+}
+
+.nav-left {
+  display: flex;
+  align-items: center;
+}
+
+#nav-middle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background-color: #f11212;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  height: 60px;
+  width: 500px;
+}
+
+#alertBox {
+  color: #f5f2f2;
+  font-size: 22px;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+#dismissBtn {
+  background-color: #4caf50;
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 18px;
+  transition: background-color 0.3s;
+  margin-left: 10px;
+}
+
+#dismissBtn:hover {
+  background-color: #45a049;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+}
+#navBar h1 {
+  font-size: 30px;
+  margin-bottom: 10px;
+}
+
+#navBar span {
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+.NavBarbtn {
+  margin-top: 10px;
+  margin-right: 10px;
+  padding: 5px 15px;
+  background-color: #333;
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+  font-size: 17px;
+}
+
+#NavBarbtn :hover {
+  background-color: #555;
+}
+
+iconify-icon[icon="fluent-emoji:owl"] {
+  font-size: 60px;
+}
+
+/* Style for the paragraph */
+#anonymousPara {
+  font-size: 24px;
+  color: #212121;
+  margin: 8px 20px;
+  line-height: 45px;
+  display: flex;
+}
+
+/* Style for the button */
+#anonymousBtn {
+  background-color: #b81515;
+  color: white;
+  padding: 2px 5px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  height: 40px;
+}
+
+iconify-icon[icon="mdi:toggle-switch"] {
+  font-size: 40px;
+}
+
+iconify-icon[icon="humbleicons:switch-off"] {
+  font-size: 40px;
+}
+
+/* style for the login bar */
+#loginDiv {
+  position: fixed;
+  top: 25%;
+  left: 20%;
+  right: 20%;
+  bottom: 25%;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: #fff;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+
+#loginMsf {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+#userNameBox {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+#userNameBox span {
+  margin-right: 10px;
+}
+
+#userName {
+  padding: 5px;
+  border: none;
+  border-radius: 4px;
+}
+
+#loginBtn button {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: #0f0e0e;
+  border: none;
+  cursor: pointer;
+  font-size: 20px;
+}
+
+#loginBtn button:hover {
+  background-color: #45a049;
+  border-radius: 4px;
+}
+
+/* style for the workspace bar */
+#WorkSpaceBar {
+  background-color: #4b4949;
+}
+
+#WorkSpacesBar p {
+  margin: 5px 0;
+}
+
+.WorkSpaceNameButton {
+  background-color: #deac47;
+  color: rgb(21, 20, 20);
+  border: none;
+  margin-right: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  width: 100px;
+  height: 36px;
+  border-radius: 4px;
+}
+
+.WorkSpaceDeleteButton {
+  background-color: white;
+  border: none;
+  color: rgb(22, 21, 21);
+  padding: 8px 8px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+#addWorkSpace {
+  background-color: #242424;
+  color: rgb(244, 242, 242);
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 13px;
+  margin-left: 5px;
+}
+
+#refreshWorkSpace {
+  background-color: white;
+  border: none;
+  color: rgb(22, 21, 21);
+  padding: 8px 8px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* Main component styles */
+#mainComponent {
+  display: flex;
+  margin-top: 20px;
+  /* min-height: 75vh; */
+  /* height: 100vh; */
+}
+
+/* Channel bar styles */
+#ChannelBar {
+  border: 1px solid #ddd;
+  flex: 1;
+  background-color: rgb(175, 173, 173);
+  padding: 10px;
+}
+
+#ChannelBar p {
+  margin: 10px 0;
+}
+
+.ChannelNameButton {
+  background-color: #282727;
+  color: rgb(244, 242, 242);
+  border: none;
+  margin-right: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  width: 90px;
+  height: 36px;
+}
+
+.ChannelDeleteButton {
+  background-color: rgb(175, 173, 173);
+  border: none;
+  color: rgb(22, 21, 21);
+  padding: 8px 8px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+#addChannel {
+  background-color: #242424;
+  color: rgb(244, 242, 242);
+  border: none;
+  padding: 5px 10px;
+  margin-right: 5px;
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 13px;
+  margin-left: 5px;
+}
+
+#refreshChannel {
+  background-color: rgb(175, 173, 173);
+  border: none;
+  color: rgb(22, 21, 21);
+  padding: 8px 8px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+  font-size: 16px;
+  margin: 4px 2px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+/* Post bar styles */
+#PostBar {
+  border: 1px solid #ddd;
+  flex: 3;
+  background-color: rgb(206, 202, 202);
+  padding: 10px;
+  margin-left: 20px;
+  height: 700px;
+}
+
+#PostBar #allPosts {
+  border: 1px solid #ddd;
+  padding: 10px;
+  /* min-height: 350px; */
+  height: 300px;
+  margin-bottom: 10px;
+  overflow-y: auto;
+}
+
+#newPost {
+  display: flex;
+  align-items: center;
+}
+
+#newPost textarea {
+  flex-grow: 1;
+  margin-right: 10px;
+}
+
+/* #newPost button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 10px;
+  cursor: pointer;
+} */
+
+button:hover {
+  opacity: 0.8;
+}
+
+#WorkSpacesBar {
+  display: none;
+  position: absolute;
+  z-index: 1000;
+  background-color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  width: 100%;
+  box-sizing: border-box;
+  padding: 10px;
+  text-align: right;
+  font-size: 20px;
+}
+
+#displayedUser {
+  padding: 10px;
+  border-radius: 5px;
+  display: inline-flex;
+  align-items: flex-end;
+  font-size: larger;
+  margin-right: 10px;
+  color: rgb(19, 18, 18);
+}
+
+#loginUserName {
+  font-weight: bold;
+}
+
+/* style for the posts */
+#posts-container {
+  /* height: 400px; */
+  height: 50vh;
+  min-height: 50px; /* Minimum height */
+  max-height: 800px; /* Maximum height */
+  overflow-y: auto;
+  border: 1px #d3d3d3;
+  padding: 15px;
+  margin: auto;
+  max-width: 1080px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.post {
+  background-color: #abd4d7;
+  background-color: rgb(164, 226, 245);
+  border: 1px solid #141414;
+  margin-top: 10px;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+.post .post-content {
+  margin-bottom: 10px;
+}
+
+.post-author {
+  font-weight: bold;
+  margin-bottom: 4px;
+}
+
+.post-timestamp {
+  font-size: 0.85em;
+  color: #080808;
+  margin-left: 10px;
+}
+
+.post-message {
+  font-size: 1em;
+  line-height: 1.4;
+  color: #333;
+}
+
+.reactions {
+  margin-top: 10px;
+}
+
+.reply-btn {
+  background-color: #23303f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  padding: 5px 15px;
+  margin-top: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.reply-btn:hover {
+  background-color: #0056b3;
+}
+
+.reply {
+  margin-left: 20px;
+  margin-top: 5px;
+  border-left: 3px solid #979fa6;
+  padding-left: 15px;
+}
+
+#curChannel {
+  font-weight: bold;
+  color: #905902;
+  margin-right: 5px;
+  font-size: 20px;
+}
+
+#input-box {
+  height: 100px;
+  width: 100%;
+  margin-bottom: 20px;
+  border: 1px #ccc;
+  padding: 10px;
+  display: block;
+}
+
+#post-input {
+  width: calc(100% - 20px);
+  height: 65px;
+  margin-bottom: 10px;
+  padding: 5px;
+  border: 1px solid #ddd;
+  font-size: 16px;
+  box-sizing: border-box;
+}
+
+.formatting-buttons button,
+.post-submit {
+  padding: 5px 5px;
+  margin-right: 5px;
+  cursor: pointer;
+  font-size: 20px;
+  transition: background-color 0.3s;
+  border-radius: 4px;
+}
+
+.formatting-buttons button:hover,
+.post-submit:hover {
+  background-color: #e7e7e7;
+}
+
+.post-submit {
+  font-weight: bold;
+  color: rgb(14, 13, 13);
+  background-color: #5cb85c;
+  border-color: #4cae4c;
+}
+
+.post-submit:hover {
+  background-color: #4cae4c;
+}
+
+.post.box {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 8px;
+  background-color: #cceaef;
+}
+
+.post-reply {
+  width: 95%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  resize: vertical;
+}
+
+.reply-buttons {
+  text-align: right;
+}
+
+/* General style for all buttons */
+.reply-buttons button {
+  padding: 5px 10px;
+  margin-right: 5px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.reply-buttons button[id$="-post"] {
+  background-color: #e8e8e8;
+}
+
+.reply-buttons button[id$="-post"]:hover {
+  background-color: #dcdcdc;
+}
+
+.reply-submit {
+  background-color: #5cb85c;
+  color: rgb(15, 15, 15);
+  font-weight: bold;
+}
+
+.reply-submit:hover {
+  background-color: #4cae4c;
+}
+
+/* Iconify icons size adjustment */
+iconify-icon {
+  font-size: 24px;
+  vertical-align: middle;
+}
+
+.reaction-buttons {
+  background-color: rgb(255, 127, 242);
+  color: #0056b3;
+}
